@@ -59,3 +59,10 @@ h2{
 .resume-section ol {
     padding-left: 1.5rem;
 }
+body {
+  background-image: url("Pinehurst.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
