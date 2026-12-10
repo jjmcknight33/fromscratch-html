@@ -1,0 +1,61 @@
+h2{
+    color: #000064
+}
+
+.resume-page-tabs {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 16px;
+    background: #102a43;
+}
+
+.resume-page-tabs a {
+    padding: 8px 14px;
+    border-radius: 999px;
+    color: #fff;
+    font-family: "Open Sans", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.resume-page-tabs a:hover,
+.resume-page-tabs a:focus-visible {
+    background: #1769aa;
+    color: #fff;
+}
+
+.resume-section h2,
+.resume-section h3 {
+    color: #102a43;
+}
+
+.resume-section h3 {
+    font-family: "Open Sans", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+}
+
+.resume-section p,
+.resume-section li {
+    line-height: 1.75;
+}
+
+.resume-section ul {
+    padding-left: 1.25rem;
+}
+
+.resume-role + .resume-role {
+    margin-top: 2rem;
+}
+
+.resume-role h3 {
+    font-size: 1.5rem;
+}
+
+.resume-section ol {
+    padding-left: 1.5rem;
+}
